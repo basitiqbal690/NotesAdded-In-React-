@@ -1,14 +1,22 @@
 import React from "react";
-import Card from "./components/card";
-import User from "./components/User";
-import Inputhandling from "./components/Inputhandling";
-import UseState from "./components/NotesProject";
 import NotesProject from "./components/NotesProject";
+import LocalStorage from "./components/LocalStorage";
+import ApiCalling from "./components/ApiCalling";
+import Axios from "./components/Axios";
+import GalleryAplication from "./components/GalleryAplication";
+import UseEffect from "./components/UseEffect";
 
 const App = () => {
   return (
     <div>
-      <NotesProject />
+      {/* <NotesProject /> */}
+      {/* <LocalStorage /> */}
+      {/* <ApiCalling /> */}
+      {/* <Axios /> */}
+
+      {/* <UseEffect /> */}
+
+      <GalleryAplication />
     </div>
   );
 };
